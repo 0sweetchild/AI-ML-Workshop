@@ -43,3 +43,35 @@ print("First element:", student_info[0])
 print("Last element:", student_info[-1])
 
 #list comprehension
+
+
+
+
+# #Tuples cannot be changed after they are created
+# student_tuple = ("Charlie", "27", "88.0","Computer Science")
+# print("First element of tuple:", student_tuple[0])
+
+# #Accesssing tuple elements
+# print("Name", student_record[0] )
+# print("Age", student_record[1] )
+
+# #Tuple unpackaging 
+# name, age, score, department = student_record
+# print("\nUnpacked Tuple:", name, "is", age, "years old with a score of", score, "in the", department, "department.")
+
+
+
+
+# Tuples cannot be changed after they are created
+student_tuple = ("Charlie", "27", "88.0", "Computer Science")
+print("First element of tuple:", student_tuple[0])
+
+print("---")
+
+# Accessing tuple elements (Fixed variable name)
+print("Name:", student_tuple[0])
+print("Age:", student_tuple[1])
+
+# Tuple unpacking (Fixed variable name)
+name, age, score, department = student_tuple
+print("\nUnpacked Tuple:", name, "is", age, "years old with a score of", score, "in the", department, "department.")
