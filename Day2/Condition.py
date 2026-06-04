@@ -11,3 +11,8 @@ def get_grade(score):
         return "D"
     else:
         return "F"
+    
+#test the function
+score = 85  
+grade = get_grade(score)
+print(f"Score: {score}, Grade: {grade}")
